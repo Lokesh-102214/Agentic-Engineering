@@ -1,0 +1,10 @@
+USER: How long does standard delivery take?
+AGENT: How long does standard delivery take?
+AGENT: {"category": "shipping", "reasoning": "The user is asking about the transit time for standard delivery, which is directly related to shipping delivery timelines."}
+AGENT: Hello there, stellar shipper! 🌟 Thanks for reaching out to us today! 📦
+
+Our super-reliable **Standard Delivery** typically takes just **3 to 5 business days** to zoom its way to your doorstep! 🚚💨 We always do our absolute best to get your exciting packages to you as quickly and safely as possible! 🚀
+
+And here is some extra-special, pocket-pleasing news just for you: **Shipping is absolutely FREE for all orders over $50!** 🎉🥳 Talk about a major win-win! 
+
+If you have a tracking number you'd like me to look up, or if you want to check some rates, just let me know! I'm always here to help! 😊✨ Have a magical day! 🌈
